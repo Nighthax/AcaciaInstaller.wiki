@@ -1,8 +1,8 @@
-Congratulations for using AcaciaInstaller
+Congratulations for using AcaciaInstaller!
 Out of the box, it should guide you through the steps to make it work.
 In order to add packages, simply follow this tutorial.
 
-Firstly, open up the .bat file in your preferred text editor. For this tutorial, I'll be using a Notepad2 fork.
+Firstly, open up the .bat file in your preferred text editor. For now, I'll be using a Notepad2 fork.
 For this tutorial, we will be looking at this section of the script:
 ![](https://i.imgur.com/LF6rHlH.png)
 
